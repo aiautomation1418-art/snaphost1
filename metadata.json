@@ -1,0 +1,8 @@
+
+{
+  "name": "SnapHost - Pro Image Hosting",
+  "description": "High-performance image hosting for automation (n8n, Make) by Mehran Ali.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
